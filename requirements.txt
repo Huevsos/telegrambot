@@ -1,1 +1,5 @@
-aiogram==3.0.0b7
+aiogram==3.13.1
+aiosqlite==0.20.0
+SQLAlchemy==2.0.36
+telethon==1.36.0
+cryptobot-python==1.1.7
